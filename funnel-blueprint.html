@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Caroline · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Caroline Rundell by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Caroline">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @trading_angel by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Caroline · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Blueprint - Caroline Rundell</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @trading_angel TikTok (55K) ──────────────────────┐
+├── @trading_angel IG (13K) ──────────────────────────┤
+├── @Trading_Angel YouTube (long-form NY-session) ────┤
+├── FxScouts feature interview (warm referral source) ┤
+└── Cold ads (Phase 4) - Meta + TikTok + YouTube ─────┘
+                              ↓
+                    BIO ROUTER (Linktree / Beacons)
+                              ↓
+              ┌──── 5-MINUTE UK TRADER BIAS SHEET ─────┐
+              │     (ScoreApp / Typeform · 4q · 4 min) │
+              │     Captures email + segments          │
+              └────────────────────┬───────────────────┘
+                                   ↓
+                          ┌────────┴────────┐
+                          ↓                 ↓
+                  Funded prop trader      Beginner / curious
+                  (Cohort-ready)          (Foundations pool)
+                          ↓                 ↓
+                  TRADING ANGEL          8-TOUCH SEGMENTED NURTURE
+                  MENTORSHIP COHORT      (Welcome flow, 10 days)
+                  ($2,495 / $4,995)      Bridges into next cohort cycle
+                          ↓                 ↓
+                  COHORT BUYER           NEXT COHORT ENROLMENT
+                  NURTURE                (when ready)
+                  (Implementation         ↓
+                  + accountability)      MENTORSHIP COHORT
+                          ↓
+                  QUALIFIED 1:1 APPLICANT
+                  (post-cohort upsell)
+                          ↓
+                  1:1 COACHING WITH CAROLINE
+                  (existing premium tier, repositioned)
+
+PARALLEL TRACK
+COHORT GRADUATES → Trading Angel Inner Circle £697/yr membership
+                   (auto-included with cohort as 1-yr trial)
+                   → renews on cycle, holds trader LTV warm year-round
+                   → past 1:1 graduates re-engaged into the same membership
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trading Angel Mentorship cohort landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Custom HTML / Webflow</td>
+</tr>
+<tr>
+<td>VSL hero asset</td>
+<td>1</td>
+<td>AG1 + Caroline</td>
+<td>Riverside + Wistia</td>
+</tr>
+<tr>
+<td>Stripe + payment + email auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + Kit / Kajabi</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>Brand colour lock (Day-1 fix)</td>
+<td>1</td>
+<td>AG1 + Caroline</td>
+<td>CSS palette swap</td>
+</tr>
+<tr>
+<td>5-Minute UK Trader Bias Sheet quiz</td>
+<td>2</td>
+<td>AG1</td>
+<td>ScoreApp or Typeform</td>
+</tr>
+<tr>
+<td>8-touch segmented nurture sequence</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Bio link router (TikTok + IG + YouTube)</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>10-day welcome flow</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Trading Angel Academy hub productisation</td>
+<td>2</td>
+<td>AG1 + Caroline</td>
+<td>Kajabi or Skool</td>
+</tr>
+<tr>
+<td>Cohort live-room infrastructure</td>
+<td>2</td>
+<td>AG1 + Caroline</td>
+<td>Discord + TradingView shared layouts</td>
+</tr>
+<tr>
+<td>NY-session content recycle (TikTok + YT shorts)</td>
+<td>3</td>
+<td>AG1 + Caroline</td>
+<td>CapCut + Frame.io</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Caroline</td>
+<td>Notion</td>
+</tr>
+<tr>
+<td>Cohort case-study capture</td>
+<td>3</td>
+<td>AG1 + Caroline</td>
+<td>Loom + Riverside</td>
+</tr>
+<tr>
+<td>Inner Circle membership build</td>
+<td>3</td>
+<td>AG1</td>
+<td>Skool or Circle</td>
+</tr>
+<tr>
+<td>Meta + TikTok + YouTube ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + TikTok Ads + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + TikTok + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + TikTok pixel</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>Course / cohort host:</strong> Kajabi (preferred all-in-one) or Skool (lighter, community-first)</li>
+<li><strong>Landing pages:</strong> Custom HTML (this build) or Webflow for ongoing iterations</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for creator audiences) or Kajabi-native</li>
+<li><strong>Quiz / Bias Sheet:</strong> ScoreApp (preferred for scoring + segmentation) or Typeform</li>
+<li><strong>Payment:</strong> Stripe (cohort + Inner Circle) with GBP-USD dual pricing</li>
+<li><strong>Video host:</strong> Wistia (cohort lessons) + YouTube (long-form) + Loom (1:1 personal video reviews)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + TikTok Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> GHL or Kajabi-native (lighter overhead for solo brand)</li>
+<li><strong>Community / Membership (Inner Circle):</strong> Skool (preferred low overhead) or Circle</li>
+<li><strong>Live trade room:</strong> Discord + TradingView shared layouts (NY-session specific)</li>
+<li><strong>Scheduling:</strong> Calendly (default) or Cal.com</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear (engineering)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Bias Sheet → Email ScoreApp triggers Kit on quiz completion with segment tag</li>
+<li>Email → Cohort Kit triggers Kajabi enrolment on cohort purchase webhook</li>
+<li>Cohort → Inner Circle Cohort purchase auto-includes 1-year Inner Circle trial</li>
+<li>Cohort → 1:1 Cohort graduates routed to 1:1 application form on completion of week 10</li>
+<li>All events → GA4 + Meta + TikTok Pixel via GTM captures full funnel attribution</li>
+<li>Past 1:1 grads → Inner Circle re-engagement sequence pulls them into the membership</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Caroline:</strong> filming (VSL + cohort lessons), live NY-session room presence, weekly group calls, monthly Inner Circle Q&amp;A, top-line decisions on copy + brand</li>
+<li><strong>AG1 (Andrei):</strong> everything else landing page build, email writing, automation setup, content production cycles, ads management, weekly reporting</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>VSL filming delays</strong> → use the FxScouts feature interview (verified video ID 6ZRdKrU6ZaI) as Phase 1 placeholder; replace with custom 4-min cohort intro by end of Phase 1</li>
+<li><strong>Brand colour disagreement</strong> → ship in AG1 gold + cream as Day-1 placeholder; lock to Caroline's palette by Day 3 once she shares the brand kit</li>
+<li><strong>Cohort capacity concern</strong> → cap first cohort at 30 seats; raise to 50 by cohort #3 once delivery rhythm is proven</li>
+<li><strong>Compliance / regulatory edge</strong> → all marketing copy reviewed against UK FCA financial-promotion guidance; Caroline approves each paid surface before launch</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 Mentorship cohort landing live 20-30 enrolments in first cohort window</li>
+<li>Phase 2 1,000+ Bias Sheet completions 8-12% social-to-email conversion</li>
+<li>Phase 3 30+ short-form posts shipped, 4 long-form NY-session breakdowns published</li>
+<li>Phase 4 Meta CPL under £18 ROAS 3x by week 12</li>
+<li>Year-1 floor target $200-520K incremental on top of existing 1:1 income</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-02 &middot; Built for @trading_angel</div>
+  </footer>
+</article>
+
+</body>
+</html>
